@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1075122178623",
+    "project_id": "looksmuxcle",
+    "storage_bucket": "looksmuxcle.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1075122178623:android:0cad1ff11bf10fd4e7068a",
+        "android_client_info": {
+          "package_name": "com.example.looksmuxcle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDptbuRMoMN0mhmh_TX9D8fYBicDDahXcE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

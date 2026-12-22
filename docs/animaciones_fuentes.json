@@ -1,0 +1,141 @@
+{
+  "provider": "ExerciseDB V1 / AscendAPI",
+  "conditions": "https://oss.exercisedb.dev/docs",
+  "retrievedAt": "2026-11-06",
+  "usage": "Proyecto personal, no comercial; GIF de 180 px con atribución",
+  "sources": [
+    {
+      "localId": "Barbell_Bench_Press_-_Medium_Grip",
+      "providerId": "EIeI8Vf",
+      "providerName": "barbell bench press",
+      "url": "https://static.exercisedb.dev/media/EIeI8Vf.gif",
+      "asset": "assets/exercises/animations/EIeI8Vf.gif"
+    },
+    {
+      "localId": "Dumbbell_Flyes",
+      "providerId": "yz9nUhF",
+      "providerName": "dumbbell fly",
+      "url": "https://static.exercisedb.dev/media/yz9nUhF.gif",
+      "asset": "assets/exercises/animations/yz9nUhF.gif"
+    },
+    {
+      "localId": "Pushups",
+      "providerId": "I4hDWkc",
+      "providerName": "push-up",
+      "url": "https://static.exercisedb.dev/media/I4hDWkc.gif",
+      "asset": "assets/exercises/animations/I4hDWkc.gif"
+    },
+    {
+      "localId": "Wide-Grip_Lat_Pulldown",
+      "providerId": "RVwzP10",
+      "providerName": "cable pulldown",
+      "url": "https://static.exercisedb.dev/media/RVwzP10.gif",
+      "asset": "assets/exercises/animations/RVwzP10.gif"
+    },
+    {
+      "localId": "Seated_Cable_Rows",
+      "providerId": "fUBheHs",
+      "providerName": "cable seated row",
+      "url": "https://static.exercisedb.dev/media/fUBheHs.gif",
+      "asset": "assets/exercises/animations/fUBheHs.gif"
+    },
+    {
+      "localId": "Pullups",
+      "providerId": "lBDjFxJ",
+      "providerName": "pull-up",
+      "url": "https://static.exercisedb.dev/media/lBDjFxJ.gif",
+      "asset": "assets/exercises/animations/lBDjFxJ.gif"
+    },
+    {
+      "localId": "Barbell_Full_Squat",
+      "providerId": "qXTaZnJ",
+      "providerName": "barbell full squat",
+      "url": "https://static.exercisedb.dev/media/qXTaZnJ.gif",
+      "asset": "assets/exercises/animations/qXTaZnJ.gif"
+    },
+    {
+      "localId": "Leg_Press",
+      "providerId": "10Z2DXU",
+      "providerName": "sled 45 degree leg press",
+      "url": "https://static.exercisedb.dev/media/10Z2DXU.gif",
+      "asset": "assets/exercises/animations/10Z2DXU.gif"
+    },
+    {
+      "localId": "Leg_Extensions",
+      "providerId": "my33uHU",
+      "providerName": "Machine Leg Extension",
+      "url": "https://static.exercisedb.dev/media/my33uHU.gif",
+      "asset": "assets/exercises/animations/my33uHU.gif"
+    },
+    {
+      "localId": "Romanian_Deadlift",
+      "providerId": "wQ2c4XD",
+      "providerName": "barbell romanian deadlift",
+      "url": "https://static.exercisedb.dev/media/wQ2c4XD.gif",
+      "asset": "assets/exercises/animations/wQ2c4XD.gif"
+    },
+    {
+      "localId": "Lying_Leg_Curls",
+      "providerId": "17lJ1kr",
+      "providerName": "Machine Lying Leg Curl",
+      "url": "https://static.exercisedb.dev/media/17lJ1kr.gif",
+      "asset": "assets/exercises/animations/17lJ1kr.gif"
+    },
+    {
+      "localId": "Side_Lateral_Raise",
+      "providerId": "DsgkuIt",
+      "providerName": "dumbbell lateral raise",
+      "url": "https://static.exercisedb.dev/media/DsgkuIt.gif",
+      "asset": "assets/exercises/animations/DsgkuIt.gif"
+    },
+    {
+      "localId": "Standing_Military_Press",
+      "providerId": "wdRZISl",
+      "providerName": "Barbell Standing Close-Grip Military Press",
+      "url": "https://static.exercisedb.dev/media/wdRZISl.gif",
+      "asset": "assets/exercises/animations/wdRZISl.gif"
+    },
+    {
+      "localId": "Incline_Dumbbell_Curl",
+      "providerId": "ae9UoXQ",
+      "providerName": "dumbbell incline curl",
+      "url": "https://static.exercisedb.dev/media/ae9UoXQ.gif",
+      "asset": "assets/exercises/animations/ae9UoXQ.gif"
+    },
+    {
+      "localId": "Hammer_Curls",
+      "providerId": "2NpxjC1",
+      "providerName": "dumbbell hammer curl",
+      "url": "https://static.exercisedb.dev/media/2NpxjC1.gif",
+      "asset": "assets/exercises/animations/2NpxjC1.gif"
+    },
+    {
+      "localId": "Lying_Triceps_Press",
+      "providerId": "iZop9xO",
+      "providerName": "barbell lying triceps extension",
+      "url": "https://static.exercisedb.dev/media/iZop9xO.gif",
+      "asset": "assets/exercises/animations/iZop9xO.gif"
+    },
+    {
+      "localId": "Standing_Calf_Raises",
+      "providerId": "ykUOVze",
+      "providerName": "Machine Standing Calf Raise",
+      "url": "https://static.exercisedb.dev/media/ykUOVze.gif",
+      "asset": "assets/exercises/animations/ykUOVze.gif"
+    },
+    {
+      "localId": "Crunches",
+      "providerId": "TFqbd8t",
+      "providerName": "crunch floor",
+      "url": "https://static.exercisedb.dev/media/TFqbd8t.gif",
+      "asset": "assets/exercises/animations/TFqbd8t.gif"
+    },
+    {
+      "localId": "Cable_Crunch",
+      "providerId": "WW95auq",
+      "providerName": "cable kneeling crunch",
+      "url": "https://static.exercisedb.dev/media/WW95auq.gif",
+      "asset": "assets/exercises/animations/WW95auq.gif"
+    }
+  ]
+}

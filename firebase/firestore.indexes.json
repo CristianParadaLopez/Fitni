@@ -1,0 +1,45 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "workoutSets",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "exerciseDefinitionId",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fecha",
+          "order": "DESCENDING"
+        }
+      ]
+    }
+  ],
+  "fieldOverrides": [
+    {
+      "collectionGroup": "trainingSources",
+      "fieldPath": "originalText",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "workoutSets",
+      "fieldPath": "notasOriginales",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "workoutSets",
+      "fieldPath": "segments",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "workoutSets",
+      "fieldPath": "annotations",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "exerciseCatalog",
+      "fieldPath": "alias",
+      "indexes": []
+    }
+  ]
+}

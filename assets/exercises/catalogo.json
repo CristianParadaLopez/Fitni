@@ -1,0 +1,282 @@
+[
+  {
+    "id": "Barbell_Bench_Press_-_Medium_Grip",
+    "nombre": "Press de banca con barra",
+    "grupoMuscular": "Pectoral",
+    "equipo": "Barra",
+    "instrucciones": [
+      "Apoya los pies y mantén la espalda estable.",
+      "Baja la barra con control y empuja sin rebotar."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Barbell_Bench_Press_-_Medium_Grip_0.jpg",
+      "assets/exercises/images/Barbell_Bench_Press_-_Medium_Grip_1.jpg"
+    ]
+  },
+  {
+    "id": "Dumbbell_Flyes",
+    "nombre": "Aperturas con mancuernas",
+    "grupoMuscular": "Pectoral",
+    "equipo": "Mancuernas",
+    "instrucciones": [
+      "Mantén una ligera flexión de codos.",
+      "Abre los brazos con control y vuelve sin golpear las mancuernas."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Dumbbell_Flyes_0.jpg",
+      "assets/exercises/images/Dumbbell_Flyes_1.jpg"
+    ]
+  },
+  {
+    "id": "Pushups",
+    "nombre": "Flexiones",
+    "grupoMuscular": "Pectoral",
+    "equipo": "Peso corporal",
+    "instrucciones": [
+      "Coloca las manos bajo los hombros.",
+      "Mantén el cuerpo alineado al bajar y subir."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Pushups_0.jpg",
+      "assets/exercises/images/Pushups_1.jpg"
+    ]
+  },
+  {
+    "id": "Wide-Grip_Lat_Pulldown",
+    "nombre": "Jalón al pecho",
+    "grupoMuscular": "Espalda",
+    "equipo": "Polea",
+    "instrucciones": [
+      "Ajusta el asiento y sujeta la barra.",
+      "Acerca la barra al pecho sin balancear el torso."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Wide-Grip_Lat_Pulldown_0.jpg",
+      "assets/exercises/images/Wide-Grip_Lat_Pulldown_1.jpg"
+    ]
+  },
+  {
+    "id": "Seated_Cable_Rows",
+    "nombre": "Remo sentado en polea",
+    "grupoMuscular": "Espalda",
+    "equipo": "Polea",
+    "instrucciones": [
+      "Siéntate con la espalda estable.",
+      "Lleva el agarre hacia el abdomen sin impulso."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Seated_Cable_Rows_0.jpg",
+      "assets/exercises/images/Seated_Cable_Rows_1.jpg"
+    ]
+  },
+  {
+    "id": "Pullups",
+    "nombre": "Dominadas",
+    "grupoMuscular": "Espalda",
+    "equipo": "Barra de dominadas",
+    "instrucciones": [
+      "Sujeta la barra con un agarre cómodo.",
+      "Eleva el cuerpo sin balancearte y desciende con control."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Pullups_0.jpg",
+      "assets/exercises/images/Pullups_1.jpg"
+    ]
+  },
+  {
+    "id": "Barbell_Full_Squat",
+    "nombre": "Sentadilla con barra",
+    "grupoMuscular": "Cuádriceps",
+    "equipo": "Barra",
+    "instrucciones": [
+      "Coloca la barra estable sobre la espalda.",
+      "Flexiona caderas y rodillas manteniendo los pies apoyados."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Barbell_Full_Squat_0.jpg",
+      "assets/exercises/images/Barbell_Full_Squat_1.jpg"
+    ]
+  },
+  {
+    "id": "Leg_Press",
+    "nombre": "Prensa de piernas",
+    "grupoMuscular": "Cuádriceps",
+    "equipo": "Máquina",
+    "instrucciones": [
+      "Ajusta el asiento y apoya toda la espalda.",
+      "Flexiona las piernas sin despegar la pelvis y empuja con control."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Leg_Press_0.jpg",
+      "assets/exercises/images/Leg_Press_1.jpg"
+    ]
+  },
+  {
+    "id": "Leg_Extensions",
+    "nombre": "Extensión de cuádriceps",
+    "grupoMuscular": "Cuádriceps",
+    "equipo": "Máquina",
+    "instrucciones": [
+      "Alinea las rodillas con el eje de la máquina.",
+      "Extiende las piernas sin impulso y baja con control."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Leg_Extensions_0.jpg",
+      "assets/exercises/images/Leg_Extensions_1.jpg"
+    ]
+  },
+  {
+    "id": "Romanian_Deadlift",
+    "nombre": "Peso muerto rumano",
+    "grupoMuscular": "Isquiosurales",
+    "equipo": "Barra",
+    "instrucciones": [
+      "Sujeta la barra cerca de las piernas.",
+      "Lleva la cadera hacia atrás con las rodillas ligeramente flexionadas."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Romanian_Deadlift_0.jpg",
+      "assets/exercises/images/Romanian_Deadlift_1.jpg"
+    ]
+  },
+  {
+    "id": "Lying_Leg_Curls",
+    "nombre": "Curl femoral acostado",
+    "grupoMuscular": "Isquiosurales",
+    "equipo": "Máquina",
+    "instrucciones": [
+      "Ajusta el rodillo por encima de los talones.",
+      "Flexiona las rodillas sin levantar la pelvis."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Lying_Leg_Curls_0.jpg",
+      "assets/exercises/images/Lying_Leg_Curls_1.jpg"
+    ]
+  },
+  {
+    "id": "Barbell_Hip_Thrust",
+    "nombre": "Empuje de cadera con barra",
+    "grupoMuscular": "Glúteo",
+    "equipo": "Barra",
+    "instrucciones": [
+      "Apoya la parte alta de la espalda en un banco estable.",
+      "Eleva la cadera sin arquear la zona lumbar."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Barbell_Hip_Thrust_0.jpg",
+      "assets/exercises/images/Barbell_Hip_Thrust_1.jpg"
+    ]
+  },
+  {
+    "id": "Side_Lateral_Raise",
+    "nombre": "Elevaciones laterales",
+    "grupoMuscular": "Deltoides lateral",
+    "equipo": "Mancuernas",
+    "instrucciones": [
+      "Sujeta las mancuernas con los codos ligeramente flexionados.",
+      "Eleva los brazos hacia los lados sin balancearte."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Side_Lateral_Raise_0.jpg",
+      "assets/exercises/images/Side_Lateral_Raise_1.jpg"
+    ]
+  },
+  {
+    "id": "Standing_Military_Press",
+    "nombre": "Press militar con barra",
+    "grupoMuscular": "Deltoides anterior",
+    "equipo": "Barra",
+    "instrucciones": [
+      "Coloca la barra frente a los hombros.",
+      "Empuja hacia arriba manteniendo el abdomen firme."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Standing_Military_Press_0.jpg",
+      "assets/exercises/images/Standing_Military_Press_1.jpg"
+    ]
+  },
+  {
+    "id": "Incline_Dumbbell_Curl",
+    "nombre": "Curl de bíceps inclinado con mancuernas",
+    "grupoMuscular": "Bíceps",
+    "equipo": "Mancuernas",
+    "instrucciones": [
+      "Apoya la espalda en un banco inclinado.",
+      "Flexiona los codos sin adelantar los hombros."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Incline_Dumbbell_Curl_0.jpg",
+      "assets/exercises/images/Incline_Dumbbell_Curl_1.jpg"
+    ]
+  },
+  {
+    "id": "Hammer_Curls",
+    "nombre": "Curl martillo",
+    "grupoMuscular": "Bíceps",
+    "equipo": "Mancuernas",
+    "instrucciones": [
+      "Sujeta las mancuernas con las palmas enfrentadas.",
+      "Flexiona los codos sin mover el torso."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Hammer_Curls_0.jpg",
+      "assets/exercises/images/Hammer_Curls_1.jpg"
+    ]
+  },
+  {
+    "id": "Lying_Triceps_Press",
+    "nombre": "Press francés con barra",
+    "grupoMuscular": "Tríceps",
+    "equipo": "Barra",
+    "instrucciones": [
+      "Acuéstate en un banco y sujeta la barra sobre el pecho.",
+      "Flexiona los codos con control y vuelve a extenderlos."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Lying_Triceps_Press_0.jpg",
+      "assets/exercises/images/Lying_Triceps_Press_1.jpg"
+    ]
+  },
+  {
+    "id": "Standing_Calf_Raises",
+    "nombre": "Elevación de pantorrillas de pie",
+    "grupoMuscular": "Gemelos",
+    "equipo": "Máquina",
+    "instrucciones": [
+      "Apoya el antepié en la plataforma.",
+      "Eleva los talones y desciende lentamente."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Standing_Calf_Raises_0.jpg",
+      "assets/exercises/images/Standing_Calf_Raises_1.jpg"
+    ]
+  },
+  {
+    "id": "Crunches",
+    "nombre": "Abdominales en el suelo",
+    "grupoMuscular": "Abdominales",
+    "equipo": "Peso corporal",
+    "instrucciones": [
+      "Acuéstate con las rodillas flexionadas.",
+      "Eleva los hombros sin tirar del cuello."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Crunches_0.jpg",
+      "assets/exercises/images/Crunches_1.jpg"
+    ]
+  },
+  {
+    "id": "Cable_Crunch",
+    "nombre": "Abdominales en polea",
+    "grupoMuscular": "Abdominales",
+    "equipo": "Polea",
+    "instrucciones": [
+      "Sujeta la cuerda junto a la cabeza.",
+      "Flexiona el tronco con control sin tirar solo con los brazos."
+    ],
+    "imagenes": [
+      "assets/exercises/images/Cable_Crunch_0.jpg",
+      "assets/exercises/images/Cable_Crunch_1.jpg"
+    ]
+  }
+]

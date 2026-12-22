@@ -1,0 +1,36 @@
+name: looksmuxcle
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  cloud_firestore: ^6.6.0
+  excel: ^4.0.6
+  firebase_auth: ^6.5.4
+  firebase_core: ^4.11.0
+  fl_chart: ^0.70.2
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_body_atlas: ^0.1.4
+  flutter_riverpod: ^3.3.2
+  lucide_icons_flutter: ^4.0.2
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/exercises/catalogo.json
+    - assets/exercises/images/
+    - assets/exercises/animations/
+    - assets/exercises/LICENSE-free-exercise-db.txt
